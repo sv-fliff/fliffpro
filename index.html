@@ -1261,6 +1261,73 @@ a{color:#3D1BB8}a:hover{color:#12121C}
 .gs-in:focus-visible{box-shadow:0 0 0 3px rgba(123,75,240,0.4)}
 :root[data-theme="light"] .gs-in{background:rgba(18,18,28,0.04)}
 .fp-search{height:calc(100% - 60px)}
+/* v3.1.61: search v2 */
+.fp-search.sx{display:flex;flex-direction:column;overflow:hidden;padding-bottom:0}
+.sx-top{display:flex;align-items:center;gap:12px;margin:2px 0 10px;flex:none}
+.sx-f{flex:1;position:relative;display:flex;align-items:center;min-width:0}
+.sx-f>svg{position:absolute;left:15px;color:var(--mu);pointer-events:none}
+.sx-f .gs-in{margin:0;padding:0 42px 0 42px}
+.sx-f .gs-in::-webkit-search-cancel-button{display:none}
+.sx-x{position:absolute;right:9px;width:28px;height:28px;border-radius:14px;border:none;background:rgba(127,127,150,0.18);color:var(--ink);display:none;align-items:center;justify-content:center;padding:0;cursor:pointer}
+.sx-f.has .sx-x{display:flex}
+.sx-cancel{flex:none;border:none;background:none;color:#B79CFF;font:600 15px 'FP Num','Inter',sans-serif;padding:0 2px;cursor:pointer}
+:root[data-theme="light"] .sx-cancel{color:#4A2BC2}
+.sx-chips{display:flex;gap:8px;overflow-x:auto;margin:0 -18px;padding:2px 18px 10px;scrollbar-width:none;flex:none}
+.sx-chips::-webkit-scrollbar{display:none}
+.sx-chip{flex:none;height:34px;padding:0 14px;border-radius:17px;border:1px solid var(--line);background:rgba(255,255,255,0.05);color:var(--ink);font:600 13px 'FP Num','Inter',sans-serif;display:flex;align-items:center;gap:6px;cursor:pointer}
+:root[data-theme="light"] .sx-chip{background:#fff;box-shadow:0 1px 1px rgba(18,18,28,0.04)}
+.sx-chip i{font-style:normal;font:500 11px 'Space Grotesk',sans-serif;color:var(--mu)}
+.sx-chip.on,:root[data-theme="light"] .sx-chip.on{background:var(--ink);border-color:var(--ink);color:var(--sheet);box-shadow:none}
+.sx-chip.on i{color:inherit;opacity:.7}
+.sx-body{flex:1;min-height:0;overflow-y:auto;margin:0 -18px;padding:0 18px 24px;gap:0 !important;-webkit-overflow-scrolling:touch}
+.sx-h{display:flex;align-items:baseline;gap:8px;margin:14px 2px 4px;font:700 13px 'FP Num','Inter',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--mu)}
+.sx-h i{font-style:normal;font:500 11px 'Space Grotesk',sans-serif;letter-spacing:0}
+.sx-h button{margin-left:auto;border:none;background:none;padding:0;font:600 13px 'FP Num','Inter',sans-serif;letter-spacing:0;text-transform:none;color:#B79CFF;cursor:pointer}
+:root[data-theme="light"] .sx-h button{color:#4A2BC2}
+.sx-rcs{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 4px}
+.sx-rc{height:34px;padding:0 13px 0 10px;border-radius:17px;border:none;background:rgba(127,127,150,0.14);color:var(--ink);font:500 14px 'FP Num','Inter',sans-serif;display:flex;align-items:center;gap:6px;cursor:pointer}
+.sx-rc svg{color:var(--mu)}
+.sx-row{display:flex;align-items:center;gap:10px;padding:10px 2px;border-bottom:1px solid var(--line);min-height:44px}
+.sx-row:last-child{border-bottom:none}
+.sx-main{flex:1;min-width:0;display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);cursor:pointer}
+.sx-main .tt{display:flex;flex:none;align-items:center}
+.sx-main .tt svg+svg{margin-left:-6px}
+.sx-main .rk{flex:none;width:14px;font:700 13px 'Space Grotesk',sans-serif;color:var(--mu);text-align:center}
+.sx-main .nm{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1}
+.sx-main .nm b{color:var(--ink) !important;font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sx-main .nm small{display:block;font-size:13px;color:var(--mu);white-space:nowrap !important;overflow:hidden;text-overflow:ellipsis}.sx-main .nm small *{white-space:nowrap;display:inline}
+.sx-main .nm small.lv{color:#F87171;font-weight:600}
+:root[data-theme="light"] .sx-main .nm small.lv{color:#D93B3B}
+.sx-main mark{background:none;color:#B79CFF;font-weight:700}
+:root[data-theme="light"] .sx-main mark{color:#4A2BC2}
+.sx-pp{flex:none;display:flex;gap:6px}
+.gp-b.sx-b{flex:none;width:54px;height:44px;border-radius:13px}
+.gp-b.sx-b>span{border-radius:13px;gap:0}
+.gp-b.sx-b b{font-size:12px;font-weight:700;gap:0}
+.gp-b.sx-b small{font-size:13px}
+.gp-b.sx-b.w{width:62px}
+.sx-card{border-radius:18px;padding:4px 12px;margin:6px 0 2px;background:rgba(255,255,255,0.06);border:1px solid var(--line)}
+:root[data-theme="light"] .sx-card{background:#fff;box-shadow:0 1px 2px rgba(18,18,28,0.05)}
+.sx-card .sx-row{border-bottom:none;padding:10px 0}
+.sx-pls{display:flex;gap:10px;overflow-x:auto;margin:6px -18px 2px;padding:0 18px 4px;scrollbar-width:none}
+.sx-pls::-webkit-scrollbar{display:none}
+.sx-pl{flex:none;width:86px;border-radius:16px;padding:12px 6px 10px;background:rgba(255,255,255,0.06);border:1px solid var(--line);display:flex;flex-direction:column;align-items:center;gap:6px;color:var(--ink);cursor:pointer;text-align:center}
+:root[data-theme="light"] .sx-pl{background:#fff;box-shadow:0 1px 2px rgba(18,18,28,0.05)}
+.sx-pl b{font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.sx-pl small{font:500 11px 'Space Grotesk',sans-serif;color:var(--mu);white-space:nowrap}
+.sx-mk{display:flex;align-items:center;gap:12px;width:100%;padding:13px 2px;border:none;border-bottom:1px solid var(--line);background:none;color:var(--ink);font:600 15px 'FP Num','Inter',sans-serif;text-align:left;cursor:pointer}
+.sx-mk small{margin-left:auto;font:500 13px 'FP Num','Inter',sans-serif;color:var(--mu)}
+.sx-mk svg{color:var(--mu);flex:none}
+.sx-none{display:flex;flex-direction:column;align-items:center;gap:6px;padding:26px 10px 8px;text-align:center}
+.sx-none span{width:52px;height:52px;border-radius:26px;background:rgba(127,127,150,0.14);display:flex;align-items:center;justify-content:center;color:var(--mu);margin-bottom:4px}
+.sx-none b{font-size:17px;font-weight:600}
+.sx-none p{margin:0;font-size:14px;color:var(--mu);line-height:1.4}
+.sx-dym{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:10px}
+.sx-bar{flex:none;margin:0 -18px;padding:10px 18px calc(14px + env(safe-area-inset-bottom));border-top:1px solid var(--line);display:none;align-items:center;gap:12px;background:var(--sheet)}
+.sx-bar.on{display:flex}
+.sx-bar span{flex:1;min-width:0;font-size:14px;color:var(--mu);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sx-bar span b{color:var(--ink);font-weight:600}
+.sx-bar button{flex:none;height:44px;padding:0 22px;border-radius:22px;border:none;background:var(--uv);color:#fff;font:600 15px 'FP Num','Inter',sans-serif;cursor:pointer}
 .gs-list{display:flex;flex-direction:column}
 .gs-row{display:flex;align-items:center;gap:12px;padding:12px 2px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
 .gs-row .tt{display:flex;flex:none}
@@ -2860,12 +2927,79 @@ function rulesSheet(){gSheet(`<h3>How these markets work</h3><div class="gs-txt"
   <p><b>Player props</b> — a player’s stat over or under the line. Lines here come from each player’s season average.</p>
   <p><b>Combos</b> multiply your legs. Every leg has to hit.</p>
   <p class="gs-ft">Demo snapshot: prices from Kalshi, lines and season stats from ESPN, Nov 18.</p></div>`,'','Market rules');}
-function searchSheet(live){const sh=gSheet(`<h3>${live?'Live now':'Search'}</h3>${live?'<p class="gs-sub">Games in progress</p>':'<input class="gs-in" type="search" placeholder="Teams or players" aria-label="Search teams or players">'}<div class="gs-list"></div>`,'fp-search',live?'Live now':'Search');
-  const list=sh.querySelector('.gs-list');
-  const draw=q=>{q=(q||'').trim().toLowerCase();const rows=Object.values(GD).filter(g=>(!live||g.live)&&(!q||(g.title+' '+g.a+' '+g.h+' '+g.props.map(p=>p.nm).join(' ')).toLowerCase().includes(q)));
-    list.innerHTML=rows.length?rows.map(g=>{const pm=q&&!g.title.toLowerCase().includes(q)&&g.props.find(p=>p.nm.toLowerCase().includes(q));
-      return `<a href="#" class="gs-row" data-gm="${g.id}" ${pm?'data-gmp':''}><span class="tt">${pm?avatar(g.lg,pm.nm,pm.c,34,g.id):tileSvg(g.lg,g.a,26)+tileSvg(g.lg,g.h,26)}</span><span class="nm"><b>${pm?pm.nm:g.title}</b><small>${pm?g.title+' · player props':g.lg.toUpperCase()+' · '+(g.live?'Live':g.when)}</small></span><em class="${g.live?'lv':''}">${g.live?'● '+liveTxt(g):g.pa+'% · '+g.ph+'%'}</em></a>`;}).join(''):'<p class="gp-empty">No games or players match.</p>';};
-  draw('');const inp=sh.querySelector('input');if(inp){inp.addEventListener('input',()=>draw(inp.value));setTimeout(()=>{try{inp.focus({preventScroll:true})}catch(_){}},380);}}
+// ---------- v3.1.61: search v2: zero state, scopes, grouped results, prices in rows, markets, typo help ----------
+function searchSheetLive(){const sh=gSheet(`<h3>Live now</h3><p class="gs-sub">Games in progress</p><div class="gs-list"></div>`,'fp-search','Live now');
+  const rows=Object.values(GD).filter(g=>g.live);sh.querySelector('.gs-list').innerHTML=rows.length?rows.map(g=>`<a href="#" class="gs-row" data-gm="${g.id}"><span class="tt">${tileSvg(g.lg,g.a,26)+tileSvg(g.lg,g.h,26)}</span><span class="nm"><b>${g.title}</b><small>${g.lg.toUpperCase()} · Live</small></span><em class="lv">● ${liveTxt(g)}</em></a>`).join(''):'<p class="gp-empty">No games are live right now.</p>';}
+const SX_ALIAS={niners:'49ers',kc:'chiefs',philly:'eagles',pats:'patriots',bucs:'buccaneers',jags:'jaguars',cards:'cardinals',dubs:'warriors',sixers:'76ers',cavs:'cavaliers',mavs:'mavericks',wolves:'timberwolves',td:'touchdowns',tds:'touchdowns',ml:'winner',moneyline:'winner',over:'total',under:'total',totals:'total',spreads:'spread',pts:'points',reb:'rebounds',ast:'assists'};
+const SX_IC={search:'<circle cx="11" cy="11" r="6"/><path d="M16 16l5 5"/>',clock:'<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>',x:'<path d="M7 7l10 10M17 7L7 17"/>',go:'<path d="M9 6l6 6-6 6"/>'};
+const sxIc=(k,s,w)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${w||1.9}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${SX_IC[k]}</svg>`;
+function sxLev(a,b){if(Math.abs(a.length-b.length)>2)return 9;let p=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const c=[i];for(let j=1;j<=b.length;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));p=c;}return p[b.length];}
+function sxRecent(add,clear){let r=[];try{r=JSON.parse(localStorage.getItem('fpSrch')||'null')||[];}catch(_){}
+  if(clear)r=[];if(add)r=[add,...r.filter(x=>x.toLowerCase()!==add.toLowerCase())].slice(0,6);if(add||clear){try{localStorage.setItem('fpSrch',JSON.stringify(r));}catch(_){}}return r;}
+const SX_MK=[['winner','Winner','Moneyline for every game'],['spread','Spread','Team lines'],['total','Total','Over and under'],['passing','Passing yards','Player lines'],['rushing','Rushing yards','Player lines'],['receiving','Receiving yards','Player lines'],['touchdowns','Touchdowns','Anytime scorers'],['points','Points','Player lines'],['rebounds','Rebounds','Player lines'],['assists','Assists','Player lines']];
+function sxFind(q0){const q=q0.trim().toLowerCase().split(/\s+/).map(w=>SX_ALIAS[w]||w).join(' ');const games=Object.values(GD).sort((a,b)=>(b.live?1:0)-(a.live?1:0)||(b.vol||0)-(a.vol||0));
+  const hit=t=>{t=String(t||'').toLowerCase();if(t.includes(q))return 2;if(q.length>=5&&t.split(/[\s@·]+/).some(w=>w.length>=4&&sxLev(w.slice(0,Math.max(q.length,w.length)),q)<=1))return 1;return 0;};
+  const R={games:[],teams:[],players:[],markets:[],fuzzy:false};const tk={},pk={};
+  games.forEach(g=>{const hg=Math.max(hit(g.title),hit(g.a+' '+g.h));if(hg){R.games.push(g);if(hg===1)R.fuzzy=true;}
+    [['X',g.a,g.an],['Y',g.h,g.hn]].forEach(([sd,c,n])=>{const h=Math.max(hit(n),c.toLowerCase()===q?2:0);if(h&&!tk[g.lg+c]){tk[g.lg+c]=1;R.teams.push({g,sd});if(h===1)R.fuzzy=true;(g.props||[]).forEach((p,i)=>{if(p.c===c&&!pk[g.id+p.nm]){pk[g.id+p.nm]=1;R.players.push({g,i});}});}});
+    (g.props||[]).forEach((p,i)=>{const h=hit(p.nm);if(h&&!pk[g.id+p.nm]){pk[g.id+p.nm]=1;R.players.push({g,i});if(h===1)R.fuzzy=true;}});});
+  const mk=SX_MK.find(m=>q.length>=3&&(m[0].startsWith(q)||m[1].toLowerCase().includes(q)||q.includes(m[0])));
+  if(mk){const k=mk[0];if(k==='winner')games.forEach(g=>R.markets.push({k:'ml',g}));else if(k==='spread')games.forEach(g=>{if(g.sh)R.markets.push({k:'sp',g});});else if(k==='total')games.forEach(g=>{if(g.tot)R.markets.push({k:'tot',g});});
+    else{const seen={};games.forEach(g=>(g.props||[]).forEach((p,i)=>{const c=((p.cat||'')+' '+(p.u||'')).toLowerCase();const ok=c.includes(k)||c.includes(k.slice(0,4))||(k==='touchdowns'&&/td/.test(c));if(ok&&!seen[g.id+p.nm]){seen[g.id+p.nm]=1;R.markets.push({k:'prop',g,i});}}));}R.mk=mk[1];}
+  return R;}
+function searchSheet(live,opt){if(live)return searchSheetLive();opt=opt||{};
+  const sh=gSheet(`<div class="sx-top"><label class="sx-f">${sxIc('search',18)}<input class="gs-in" type="search" placeholder="Teams, players or markets" aria-label="Search teams, players or markets" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="sx-x" aria-label="Clear search">${sxIc('x',14,2.6)}</button></label><button class="sx-cancel">Cancel</button></div>
+    <div class="sx-chips" role="tablist"></div><div class="sx-body fp-alt"></div><div class="sx-bar"><span></span><button>Review</button></div>`,'fp-search sx','Search');
+  const inp=sh.querySelector('input'),body=sh.querySelector('.sx-body'),chips=sh.querySelector('.sx-chips'),bar=sh.querySelector('.sx-bar');let scope='all';
+  const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const hl=(t,q)=>{t=esc(t);if(!q)return t;const i=t.toLowerCase().indexOf(q.toLowerCase());return i<0?t:t.slice(0,i)+'<mark>'+t.slice(i,i+q.length)+'</mark>'+t.slice(i+q.length);};
+  const vol=g=>g.vol?' · '+(g.sim?'$':'')+kf(g.vol)+' vol':'';
+  const sub=g=>g.live?`<small class="lv">● ${liveTxt(g)}</small>`:`<small>${g.vol?'':g.lg.toUpperCase()+' · '}${g.when||'Today'}${vol(g)}</small>`;
+  const pb=(pick,lab,p,col,w)=>`<button data-bezel="1" class="gp-b sx-b${w?' w':''}" data-pick="${pick}" data-pc="${col}"><span><b>${lab}</b><small>${p}%</small></span></button>`;
+  const ml=(g,sd)=>pb(`ml|${sd}||${g.id}`,sd==='X'?g.a:g.h,sd==='X'?g.pa:g.ph,gcol(g.lg,sd==='X'?g.a:g.h)[0]);
+  const gRow=(g,q,rk)=>`<div class="sx-row"><a href="#" class="sx-main" data-gm="${g.id}">${rk?`<span class="rk">${rk}</span>`:''}<span class="tt">${tileSvg(g.lg,g.a,26)+tileSvg(g.lg,g.h,26)}</span><span class="nm"><b>${hl(g.title,q)}</b>${sub(g)}</span></a><span class="sx-pp">${ml(g,'X')+ml(g,'Y')}</span></div>`;
+  const tRow=(t,q)=>{const g=t.g,me=t.sd==='X',c=me?g.a:g.h;return `<div class="sx-row"><a href="#" class="sx-main" data-gm="${g.id}"><span class="tt">${tileSvg(g.lg,c,34)}</span><span class="nm"><b>${hl(me?g.an:g.hn,q)}</b><small${g.live?' class="lv"':''}>${g.live?'● Live · ':g.lg.toUpperCase()+' · '}${me?'@ '+g.hn:'vs '+g.an}${g.live?'':' · '+(g.when||'Today')}</small></span></a><span class="sx-pp">${pb(`ml|${t.sd}||${g.id}`,'Win',me?g.pa:g.ph,gcol(g.lg,c)[0],1)}</span></div>`;};
+  const pRow=(x,q)=>{const g=x.g,pr=g.props[x.i],[ln,u]=cpLine(pr),f=gcol(g.lg,pr.c)[0];return `<div class="sx-row"><a href="#" class="sx-main" data-pl="${g.id}|${pr.nm}" role="link"><span class="tt">${avatar(g.lg,pr.nm,pr.c,36)}</span><span class="nm"><b>${hl(pr.nm,q)}</b><small>${pr.c}${pr.pos?' · '+pr.pos:''} · ${ln} ${u}</small></span></a><span class="sx-pp">${propBtn(g,x.i,'O','Yes',pr.po,f).replace('class="gp-b"','class="gp-b sx-b"')+propBtn(g,x.i,'U','No',pr.pu,f).replace('class="gp-b"','class="gp-b sx-b"')}</span></div>`;};
+  const mRow=m=>{const g=m.g;if(m.k==='prop')return pRow(m,'');if(m.k==='ml')return gRow(g,'');const sp=m.k==='sp';const a=sp?[g.sa,g.sh]:['O '+g.tot,'U '+g.tot],p=sp?g.spp:g.top,cd=sp?['sp|X||','sp|Y||']:['tot|O||','tot|U||'];
+    return `<div class="sx-row"><a href="#" class="sx-main" data-gm="${g.id}"><span class="tt">${tileSvg(g.lg,g.a,26)+tileSvg(g.lg,g.h,26)}</span><span class="nm"><b>${g.title}</b><small>${sp?'Spread':'Total'} · ${g.live?'Live':(g.when||'Today')}</small></span></a><span class="sx-pp">${pb(cd[0]+g.id,a[0],p[0],sp?gcol(g.lg,g.a)[0]:'',1)+pb(cd[1]+g.id,a[1],p[1],sp?gcol(g.lg,g.h)[0]:'',1)}</span></div>`;};
+  const H=(t,n,more)=>`<h4 class="sx-h">${t}${n!=null?` <i>${n}</i>`:''}${more?`<button data-sxs="${more}">See all</button>`:''}</h4>`;
+  const trending=n=>Object.values(GD).sort((a,b)=>(b.vol||0)-(a.vol||0)).slice(0,n);
+  const setChips=R=>{const c=R?{all:R.games.length+R.teams.length+R.players.length+R.markets.length,games:R.games.length,teams:R.teams.length,players:R.players.length,markets:R.markets.length}:null;
+    chips.innerHTML=[['all','All'],['games','Games'],['teams','Teams'],['players','Players'],['markets','Markets']].map(([k,l])=>`<button class="sx-chip${scope===k?' on':''}" role="tab" aria-selected="${scope===k}" data-sxs="${k}">${l}${c?` <i>${c[k]}</i>`:''}</button>`).join('');};
+  const draw=()=>{const q=inp.value.trim();sh.querySelector('.sx-f').classList.toggle('has',!!inp.value);let h='';
+    if(!q){setChips(null);const pool=cpPool();
+      if(scope==='all'){const rc=sxRecent();if(rc.length)h+=`<h4 class="sx-h">Recent<button data-sxclear="1">Clear</button></h4><div class="sx-rcs">${rc.map(r=>`<button class="sx-rc" data-sxq="${esc(r)}">${sxIc('clock',15)}${esc(r)}</button>`).join('')}</div>`;
+        h+=H('Trending now')+trending(5).map((g,i)=>gRow(g,'',i+1)).join('');
+        h+=H('Popular players')+`<div class="sx-pls">${pool.slice(0,8).map(([g,i])=>{const pr=g.props[i],[ln,u]=cpLine(pr);return `<div class="sx-pl" data-pl="${g.id}|${pr.nm}" role="link" tabindex="0">${avatar(g.lg,pr.nm,pr.c,44)}<b>${cpShort(pr.nm)}</b><small>${ln} ${u}</small></div>`;}).join('')}</div>`;}
+      else if(scope==='games')h+=H('All games')+Object.values(GD).sort((a,b)=>(b.live?1:0)-(a.live?1:0)).map(g=>gRow(g,'')).join('');
+      else if(scope==='teams'){const s={};h+=H('Teams playing today');Object.values(GD).forEach(g=>[['X',g.a],['Y',g.h]].forEach(([sd,c])=>{if(!s[g.lg+c]){s[g.lg+c]=1;h+=tRow({g,sd},'');}}));}
+      else if(scope==='players')h+=H('Popular players')+pool.slice(0,14).map(([g,i])=>pRow({g,i},'')).join('');
+      else h+=H('Browse markets')+SX_MK.map(m=>`<button class="sx-mk" data-sxq="${m[1]}">${m[1]}<small>${m[2]}</small>${sxIc('go',16,2)}</button>`).join('');
+    }else{const R=sxFind(q);setChips(R);const tot=R.games.length+R.teams.length+R.players.length+R.markets.length;
+      if(!tot){const names=[];Object.values(GD).forEach(g=>{names.push(g.an,g.hn);(g.props||[]).forEach(p=>names.push(p.nm));});const ql=q.toLowerCase();
+        const dym=[...new Set(names)].map(n=>[Math.min(...n.toLowerCase().split(' ').map(w=>sxLev(w,ql))),n]).filter(x=>x[0]<=2).sort((a,b)=>a[0]-b[0]).slice(0,3);
+        h+=`<div class="sx-none"><span>${sxIc('search',24)}</span><b>No matches for “${esc(q)}”</b><p>Check the spelling, or try a team, a player or a market like “spread”.</p>${dym.length?`<div class="sx-dym">${dym.map(d=>`<button class="sx-rc" data-sxq="${esc(d[1])}">${sxIc('search',14)}${esc(d[1])}</button>`).join('')}</div>`:''}</div>`+H('Trending now')+trending(4).map((g,i)=>gRow(g,'',i+1)).join('');}
+      else{const all=scope==='all',cap=(a,n)=>all?a.slice(0,n):a;
+        if(all){const top=R.teams[0]?tRow(R.teams[0],q):R.players[0]?pRow(R.players[0],q):R.markets.length?'':gRow(R.games[0],q);if(top)h+=H(R.fuzzy?'Closest match':'Top result')+`<div class="sx-card">${top}</div>`;}
+        if((all||scope==='markets')&&R.markets.length)h+=H((R.mk||'Markets'),R.markets.length,all&&R.markets.length>4?'markets':'')+cap(R.markets,4).map(mRow).join('');
+        if((all||scope==='games')&&R.games.length)h+=H('Games',R.games.length,all&&R.games.length>3?'games':'')+cap(R.games,3).map(g=>gRow(g,q)).join('');
+        if((all||scope==='players')&&R.players.length)h+=H('Players',R.players.length,all&&R.players.length>4?'players':'')+cap(R.players,4).map(x=>pRow(x,q)).join('');
+        if(scope==='teams'&&R.teams.length)h+=H('Teams',R.teams.length)+R.teams.map(t=>tRow(t,q)).join('');
+        if(!all&&!R[scope].length)h+=`<div class="sx-none"><b>No ${scope} for “${esc(q)}”</b><p>There are results under other tabs.</p></div>`;}}
+    body.innerHTML=h;body.scrollTop=0;pickPaint();sync();};
+  const sync=()=>{const n=S.picks.length;bar.classList.toggle('on',n>0);if(n){const last=S.picks[n-1];bar.querySelector('span').innerHTML=`<b>${n} pick${n>1?'s':''}</b> · ${esc(last.label||last.name||last.t||'added')}`;}};
+  sh.addEventListener('click',e=>{const t=e.target;let b;
+    if(t.closest('.sx-cancel')){sh._close();return;}
+    if(t.closest('.sx-x')){inp.value='';draw();inp.focus();return;}
+    if((b=t.closest('[data-sxclear]'))){sxRecent(null,true);draw();return;}
+    if((b=t.closest('[data-sxq]'))){inp.value=b.dataset.sxq;scope='all';draw();return;}
+    if((b=t.closest('[data-sxs]'))){scope=b.dataset.sxs;draw();return;}
+    if(t.closest('.sx-bar button')){sh._close();setTimeout(()=>{try{betSheet();}catch(_){}} ,320);return;}
+    if(t.closest('.sx-main,.sx-pl')&&inp.value.trim().length>1)sxRecent(inp.value.trim());
+    });
+  const onPick=e=>{if(!e.target.closest)return;if(e.target.closest('.fp-search.sx .sx-main,.fp-search.sx .sx-pl')&&inp.value.trim().length>1)sxRecent(inp.value.trim());if(e.target.closest('.fp-search.sx [data-pick]')){setTimeout(()=>{pickPaint();sync();},60);setTimeout(sync,300);}};window.addEventListener('click',onPick,true);sh._onclose=()=>window.removeEventListener('click',onPick,true);
+  inp.addEventListener('input',()=>{scope='all';draw();});
+  draw();if(!opt.nofocus)setTimeout(()=>{try{inp.focus({preventScroll:true})}catch(_){}},380);return sh;}
 // ---------- v2.9.3: Deposit and Withdraw sheet (amount keypad, method picker, fees, limits) ----------
 const CASH_IC={
   wallet:'<path d="M4 7.5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M4 8V6.5A1.5 1.5 0 0 1 5.5 5H16"/><circle cx="16" cy="13.5" r="1.2"/>',
@@ -3449,7 +3583,7 @@ function propWheel(){
 setInterval(()=>{if(!document.hidden)propWheel();},600);
 
 // version check: compare this build with the one on the server and offer a one-tap update
-const APP_V='3.1.60';const VER={latest:null,st:'idle'};
+const APP_V='3.1.61';const VER={latest:null,st:'idle'};
 function verNewer(a,b){const x=String(a).split('.').map(Number),y=String(b).split('.').map(Number);for(let k=0;k<Math.max(x.length,y.length);k++){const d=(x[k]||0)-(y[k]||0);if(d)return d>0;}return false;}
 function verCheck(){VER.st='checking';verPaint();return fetch('version.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(j=>{VER.latest=j.v;VER.st=verNewer(j.v,APP_V)?'old':'ok';}).catch(()=>{VER.st='err';}).then(()=>{verPaint();return VER.st;});}
 function verHtml(){const st=VER.st;return `<span class="kl"><span>Version ${APP_V}</span><small>${st==='old'?'Version '+VER.latest+' is available':st==='ok'?'You’re on the latest version':st==='err'?'Couldn’t check. Are you online?':'Checking for updates…'}</small></span>${st==='old'?'<button class="vb" data-verup="1">Update</button>':st==='ok'?'<b aria-hidden="true">✓</b>':st==='err'?'<button class="vb ghost" data-verchk="1">Retry</button>':''}`;}
